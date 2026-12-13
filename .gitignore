@@ -1,0 +1,16 @@
+# Build output and tools
+build/
+.dart_tool/
+.idea/
+.gradle/
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+__pycache__/
+# Signing keys, local paths, packaged apps
+*.keystore
+*.jks
+key.properties
+local.properties
+*.apk
+*.idsig
